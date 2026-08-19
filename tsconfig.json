@@ -1,5 +1,16 @@
 {
   "extends": "@react-native/typescript-config",
+  "compilerOptions": {
+    "skipLibCheck": true,
+    "baseUrl": ".",
+    "ignoreDeprecations": "6.0",
+    "paths": {
+      "whisper.rn": ["src/types/whisper-rn-shims.d.ts"],
+      "whisper.rn/realtime-transcription": ["src/types/whisper-rn-shims.d.ts"],
+      "whisper.rn/realtime-transcription/RealtimeTranscriber": ["src/types/whisper-rn-shims.d.ts"],
+      "whisper.rn/realtime-transcription/adapters/AudioPcmStreamAdapter": ["src/types/whisper-rn-shims.d.ts"]
+    }
+  },
   "include": ["**/*.ts", "**/*.tsx"],
   "exclude": ["**/node_modules", "**/Pods"]
 }

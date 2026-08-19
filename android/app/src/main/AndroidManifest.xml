@@ -1,6 +1,10 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
     <uses-permission android:name="android.permission.INTERNET" />
+    <!-- Needed to capture microphone audio for on-device Whisper transcription -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <!-- Model files are cached under app-scoped storage, no extra storage permission required on API 24+ -->
+    <uses-feature android:name="android.hardware.microphone" android:required="true" />
 
     <application
       android:name=".MainApplication"

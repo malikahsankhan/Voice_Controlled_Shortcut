@@ -1,0 +1,288 @@
+diff --git a/node_modules/@fugood/react-native-audio-pcm-stream/android/build/.transforms/778a7d36920dfa0d295ef1056561dc85/results.bin b/node_modules/@fugood/react-native-audio-pcm-stream/android/build/.transforms/778a7d36920dfa0d295ef1056561dc85/results.bin
+new file mode 100644
+index 0000000..7ed749e
+--- /dev/null
++++ b/node_modules/@fugood/react-native-audio-pcm-stream/android/build/.transforms/778a7d36920dfa0d295ef1056561dc85/results.bin
+@@ -0,0 +1 @@
++o/bundleLibRuntimeToDirDebug
+diff --git a/node_modules/@fugood/react-native-audio-pcm-stream/android/build/.transforms/778a7d36920dfa0d295ef1056561dc85/transformed/bundleLibRuntimeToDirDebug/desugar_graph.bin b/node_modules/@fugood/react-native-audio-pcm-stream/android/build/.transforms/778a7d36920dfa0d295ef1056561dc85/transformed/bundleLibRuntimeToDirDebug/desugar_graph.bin
+new file mode 100644
+index 0000000..c7ebc52
+Binary files /dev/null and b/node_modules/@fugood/react-native-audio-pcm-stream/android/build/.transforms/778a7d36920dfa0d295ef1056561dc85/transformed/bundleLibRuntimeToDirDebug/desugar_graph.bin differ
+diff --git a/node_modules/@fugood/react-native-audio-pcm-stream/android/build/intermediates/aapt_friendly_merged_manifests/debug/processDebugManifest/aapt/AndroidManifest.xml b/node_modules/@fugood/react-native-audio-pcm-stream/android/build/intermediates/aapt_friendly_merged_manifests/debug/processDebugManifest/aapt/AndroidManifest.xml
+new file mode 100644
+index 0000000..5ab8304
+--- /dev/null
++++ b/node_modules/@fugood/react-native-audio-pcm-stream/android/build/intermediates/aapt_friendly_merged_manifests/debug/processDebugManifest/aapt/AndroidManifest.xml
+@@ -0,0 +1,9 @@
++<?xml version="1.0" encoding="utf-8"?>
++<manifest xmlns:android="http://schemas.android.com/apk/res/android"
++    package="com.imxiqi.rnliveaudiostream" >
++
++    <uses-sdk android:minSdkVersion="24" />
++
++    <uses-permission android:name="android.permission.RECORD_AUDIO" />
++
++</manifest>
+\ No newline at end of file
+diff --git a/node_modules/@fugood/react-native-audio-pcm-stream/android/build/intermediates/aapt_friendly_merged_manifests/debug/processDebugManifest/aapt/output-metadata.json b/node_modules/@fugood/react-native-audio-pcm-stream/android/build/intermediates/aapt_friendly_merged_manifests/debug/processDebugManifest/aapt/output-metadata.json
+new file mode 100644
+index 0000000..e58d7c1
+--- /dev/null
++++ b/node_modules/@fugood/react-native-audio-pcm-stream/android/build/intermediates/aapt_friendly_merged_manifests/debug/processDebugManifest/aapt/output-metadata.json
+@@ -0,0 +1,18 @@
++{
++  "version": 3,
++  "artifactType": {
++    "type": "AAPT_FRIENDLY_MERGED_MANIFESTS",
++    "kind": "Directory"
++  },
++  "applicationId": "com.imxiqi.rnliveaudiostream",
++  "variantName": "debug",
++  "elements": [
++    {
++      "type": "SINGLE",
++      "filters": [],
++      "attributes": [],
++      "outputFile": "AndroidManifest.xml"
++    }
++  ],
++  "elementType": "File"
++}
+\ No newline at end of file
+diff --git a/node_modules/@fugood/react-native-audio-pcm-stream/android/build/intermediates/aar_metadata/debug/writeDebugAarMetadata/aar-metadata.properties b/node_modules/@fugood/react-native-audio-pcm-stream/android/build/intermediates/aar_metadata/debug/writeDebugAarMetadata/aar-metadata.properties
+new file mode 100644
+index 0000000..b4c821b
+--- /dev/null
++++ b/node_modules/@fugood/react-native-audio-pcm-stream/android/build/intermediates/aar_metadata/debug/writeDebugAarMetadata/aar-metadata.properties
+@@ -0,0 +1,7 @@
++aarFormatVersion=1.0
++aarMetadataVersion=1.0
++minCompileSdk=37
++minCompileMinorSdk=0
++minCompileSdkExtension=0
++minAndroidGradlePluginVersion=1.0.0
++coreLibraryDesugaringEnabled=false
+diff --git a/node_modules/@fugood/react-native-audio-pcm-stream/android/build/intermediates/android_res_source_set_path_map/debug/mapDebugSourceSetPaths/file-map.txt b/node_modules/@fugood/react-native-audio-pcm-stream/android/build/intermediates/android_res_source_set_path_map/debug/mapDebugSourceSetPaths/file-map.txt
+new file mode 100644
+index 0000000..c325677
+--- /dev/null
++++ b/node_modules/@fugood/react-native-audio-pcm-stream/android/build/intermediates/android_res_source_set_path_map/debug/mapDebugSourceSetPaths/file-map.txt
+@@ -0,0 +1,9 @@
++com.imxiqi.rnliveaudiostream.fugood_react-native-audio-pcm-stream-pngs-0 C:\projects\NextJsAxcelPractice\MyFirstApp\node_modules\@fugood\react-native-audio-pcm-stream\android\build\generated\res\pngs\debug
++com.imxiqi.rnliveaudiostream.fugood_react-native-audio-pcm-stream-updated_navigation_xml-1 C:\projects\NextJsAxcelPractice\MyFirstApp\node_modules\@fugood\react-native-audio-pcm-stream\android\build\generated\updated_navigation_xml\debug
++com.imxiqi.rnliveaudiostream.fugood_react-native-audio-pcm-stream-mergeDebugResources-2 C:\projects\NextJsAxcelPractice\MyFirstApp\node_modules\@fugood\react-native-audio-pcm-stream\android\build\intermediates\incremental\debug\mergeDebugResources\merged.dir
++com.imxiqi.rnliveaudiostream.fugood_react-native-audio-pcm-stream-mergeDebugResources-3 C:\projects\NextJsAxcelPractice\MyFirstApp\node_modules\@fugood\react-native-audio-pcm-stream\android\build\intermediates\incremental\debug\mergeDebugResources\stripped.dir
++com.imxiqi.rnliveaudiostream.fugood_react-native-audio-pcm-stream-debug-4 C:\projects\NextJsAxcelPractice\MyFirstApp\node_modules\@fugood\react-native-audio-pcm-stream\android\build\intermediates\merged_res\debug\mergeDebugResources
++com.imxiqi.rnliveaudiostream.fugood_react-native-audio-pcm-stream-debug-5 C:\projects\NextJsAxcelPractice\MyFirstApp\node_modules\@fugood\react-native-audio-pcm-stream\android\build\intermediates\packaged_res\debug\packageDebugResources
++com.imxiqi.rnliveaudiostream.fugood_react-native-audio-pcm-stream-debug-6 C:\projects\NextJsAxcelPractice\MyFirstApp\node_modules\@fugood\react-native-audio-pcm-stream\android\src\debug\res
++com.imxiqi.rnliveaudiostream.fugood_react-native-audio-pcm-stream-main-7 C:\projects\NextJsAxcelPractice\MyFirstApp\node_modules\@fugood\react-native-audio-pcm-stream\android\src\main\res
++gradleHome-0 C:\Users\Dell\.gradle
+\ No newline at end of file
+diff --git a/node_modules/@fugood/react-native-audio-pcm-stream/android/build/intermediates/annotation_processor_list/debug/javaPreCompileDebug/annotationProcessors.json b/node_modules/@fugood/react-native-audio-pcm-stream/android/build/intermediates/annotation_processor_list/debug/javaPreCompileDebug/annotationProcessors.json
+new file mode 100644
+index 0000000..9e26dfe
+--- /dev/null
++++ b/node_modules/@fugood/react-native-audio-pcm-stream/android/build/intermediates/annotation_processor_list/debug/javaPreCompileDebug/annotationProcessors.json
+@@ -0,0 +1 @@
++{}
+\ No newline at end of file
+diff --git a/node_modules/@fugood/react-native-audio-pcm-stream/android/build/intermediates/compile_library_classes_jar/debug/bundleLibCompileToJarDebug/classes.jar b/node_modules/@fugood/react-native-audio-pcm-stream/android/build/intermediates/compile_library_classes_jar/debug/bundleLibCompileToJarDebug/classes.jar
+new file mode 100644
+index 0000000..22fd2c2
+Binary files /dev/null and b/node_modules/@fugood/react-native-audio-pcm-stream/android/build/intermediates/compile_library_classes_jar/debug/bundleLibCompileToJarDebug/classes.jar differ
+diff --git a/node_modules/@fugood/react-native-audio-pcm-stream/android/build/intermediates/compile_r_class_jar/debug/generateDebugRFile/R.jar b/node_modules/@fugood/react-native-audio-pcm-stream/android/build/intermediates/compile_r_class_jar/debug/generateDebugRFile/R.jar
+new file mode 100644
+index 0000000..3001e61
+Binary files /dev/null and b/node_modules/@fugood/react-native-audio-pcm-stream/android/build/intermediates/compile_r_class_jar/debug/generateDebugRFile/R.jar differ
+diff --git a/node_modules/@fugood/react-native-audio-pcm-stream/android/build/intermediates/compile_symbol_list/debug/generateDebugRFile/R.txt b/node_modules/@fugood/react-native-audio-pcm-stream/android/build/intermediates/compile_symbol_list/debug/generateDebugRFile/R.txt
+new file mode 100644
+index 0000000..e69de29
+diff --git a/node_modules/@fugood/react-native-audio-pcm-stream/android/build/intermediates/incremental/debug/packageDebugResources/compile-file-map.properties b/node_modules/@fugood/react-native-audio-pcm-stream/android/build/intermediates/incremental/debug/packageDebugResources/compile-file-map.properties
+new file mode 100644
+index 0000000..2f59776
+--- /dev/null
++++ b/node_modules/@fugood/react-native-audio-pcm-stream/android/build/intermediates/incremental/debug/packageDebugResources/compile-file-map.properties
+@@ -0,0 +1 @@
++#Wed Aug 19 10:38:18 PKT 2026
+diff --git a/node_modules/@fugood/react-native-audio-pcm-stream/android/build/intermediates/incremental/debug/packageDebugResources/merger.xml b/node_modules/@fugood/react-native-audio-pcm-stream/android/build/intermediates/incremental/debug/packageDebugResources/merger.xml
+new file mode 100644
+index 0000000..5037c9a
+--- /dev/null
++++ b/node_modules/@fugood/react-native-audio-pcm-stream/android/build/intermediates/incremental/debug/packageDebugResources/merger.xml
+@@ -0,0 +1,2 @@
++<?xml version="1.0" encoding="utf-8"?>
++<merger version="3"><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="main$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="C:\projects\NextJsAxcelPractice\MyFirstApp\node_modules\@fugood\react-native-audio-pcm-stream\android\src\main\res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="main" generated-set="main$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~:!&lt;dir>navigation"><source path="C:\projects\NextJsAxcelPractice\MyFirstApp\node_modules\@fugood\react-native-audio-pcm-stream\android\src\main\res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="debug$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="C:\projects\NextJsAxcelPractice\MyFirstApp\node_modules\@fugood\react-native-audio-pcm-stream\android\src\debug\res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="debug" generated-set="debug$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~:!&lt;dir>navigation"><source path="C:\projects\NextJsAxcelPractice\MyFirstApp\node_modules\@fugood\react-native-audio-pcm-stream\android\src\debug\res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="generated$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"/><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="generated" generated-set="generated$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~:!&lt;dir>navigation"/><mergedItems/></merger>
+\ No newline at end of file
+diff --git a/node_modules/@fugood/react-native-audio-pcm-stream/android/build/intermediates/incremental/mergeDebugAssets/merger.xml b/node_modules/@fugood/react-native-audio-pcm-stream/android/build/intermediates/incremental/mergeDebugAssets/merger.xml
+new file mode 100644
+index 0000000..5fddb96
+--- /dev/null
++++ b/node_modules/@fugood/react-native-audio-pcm-stream/android/build/intermediates/incremental/mergeDebugAssets/merger.xml
+@@ -0,0 +1,2 @@
++<?xml version="1.0" encoding="utf-8"?>
++<merger version="3"><dataSet config="main" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="C:\projects\NextJsAxcelPractice\MyFirstApp\node_modules\@fugood\react-native-audio-pcm-stream\android\src\main\assets"/></dataSet><dataSet config="debug" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="C:\projects\NextJsAxcelPractice\MyFirstApp\node_modules\@fugood\react-native-audio-pcm-stream\android\src\debug\assets"/></dataSet></merger>
+\ No newline at end of file
+diff --git a/node_modules/@fugood/react-native-audio-pcm-stream/android/build/intermediates/incremental/mergeDebugJniLibFolders/merger.xml b/node_modules/@fugood/react-native-audio-pcm-stream/android/build/intermediates/incremental/mergeDebugJniLibFolders/merger.xml
+new file mode 100644
+index 0000000..d8510c8
+--- /dev/null
++++ b/node_modules/@fugood/react-native-audio-pcm-stream/android/build/intermediates/incremental/mergeDebugJniLibFolders/merger.xml
+@@ -0,0 +1,2 @@
++<?xml version="1.0" encoding="utf-8"?>
++<merger version="3"><dataSet config="main" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="C:\projects\NextJsAxcelPractice\MyFirstApp\node_modules\@fugood\react-native-audio-pcm-stream\android\src\main\jniLibs"/></dataSet><dataSet config="debug" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="C:\projects\NextJsAxcelPractice\MyFirstApp\node_modules\@fugood\react-native-audio-pcm-stream\android\src\debug\jniLibs"/></dataSet></merger>
+\ No newline at end of file
+diff --git a/node_modules/@fugood/react-native-audio-pcm-stream/android/build/intermediates/javac/debug/compileDebugJavaWithJavac/classes/com/imxiqi/rnliveaudiostream/RNLiveAudioStreamModule$1.class b/node_modules/@fugood/react-native-audio-pcm-stream/android/build/intermediates/javac/debug/compileDebugJavaWithJavac/classes/com/imxiqi/rnliveaudiostream/RNLiveAudioStreamModule$1.class
+new file mode 100644
+index 0000000..44d4425
+Binary files /dev/null and b/node_modules/@fugood/react-native-audio-pcm-stream/android/build/intermediates/javac/debug/compileDebugJavaWithJavac/classes/com/imxiqi/rnliveaudiostream/RNLiveAudioStreamModule$1.class differ
+diff --git a/node_modules/@fugood/react-native-audio-pcm-stream/android/build/intermediates/javac/debug/compileDebugJavaWithJavac/classes/com/imxiqi/rnliveaudiostream/RNLiveAudioStreamModule.class b/node_modules/@fugood/react-native-audio-pcm-stream/android/build/intermediates/javac/debug/compileDebugJavaWithJavac/classes/com/imxiqi/rnliveaudiostream/RNLiveAudioStreamModule.class
+new file mode 100644
+index 0000000..4bb85eb
+Binary files /dev/null and b/node_modules/@fugood/react-native-audio-pcm-stream/android/build/intermediates/javac/debug/compileDebugJavaWithJavac/classes/com/imxiqi/rnliveaudiostream/RNLiveAudioStreamModule.class differ
+diff --git a/node_modules/@fugood/react-native-audio-pcm-stream/android/build/intermediates/javac/debug/compileDebugJavaWithJavac/classes/com/imxiqi/rnliveaudiostream/RNLiveAudioStreamPackage.class b/node_modules/@fugood/react-native-audio-pcm-stream/android/build/intermediates/javac/debug/compileDebugJavaWithJavac/classes/com/imxiqi/rnliveaudiostream/RNLiveAudioStreamPackage.class
+new file mode 100644
+index 0000000..7a96287
+Binary files /dev/null and b/node_modules/@fugood/react-native-audio-pcm-stream/android/build/intermediates/javac/debug/compileDebugJavaWithJavac/classes/com/imxiqi/rnliveaudiostream/RNLiveAudioStreamPackage.class differ
+diff --git a/node_modules/@fugood/react-native-audio-pcm-stream/android/build/intermediates/local_only_symbol_list/debug/parseDebugLocalResources/R-def.txt b/node_modules/@fugood/react-native-audio-pcm-stream/android/build/intermediates/local_only_symbol_list/debug/parseDebugLocalResources/R-def.txt
+new file mode 100644
+index 0000000..78ac5b8
+--- /dev/null
++++ b/node_modules/@fugood/react-native-audio-pcm-stream/android/build/intermediates/local_only_symbol_list/debug/parseDebugLocalResources/R-def.txt
+@@ -0,0 +1,2 @@
++R_DEF: Internal format may change without notice
++local
+diff --git a/node_modules/@fugood/react-native-audio-pcm-stream/android/build/intermediates/manifest_merge_blame_file/debug/processDebugManifest/manifest-merger-blame-debug-report.txt b/node_modules/@fugood/react-native-audio-pcm-stream/android/build/intermediates/manifest_merge_blame_file/debug/processDebugManifest/manifest-merger-blame-debug-report.txt
+new file mode 100644
+index 0000000..5d6bdb3
+--- /dev/null
++++ b/node_modules/@fugood/react-native-audio-pcm-stream/android/build/intermediates/manifest_merge_blame_file/debug/processDebugManifest/manifest-merger-blame-debug-report.txt
+@@ -0,0 +1,13 @@
++1<?xml version="1.0" encoding="utf-8"?>
++2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
++3    package="com.imxiqi.rnliveaudiostream" >
++4
++5    <uses-sdk android:minSdkVersion="24" />
++5-->INJECTED
++5-->INJECTED
++6
++7    <uses-permission android:name="android.permission.RECORD_AUDIO" />
++7-->C:\projects\NextJsAxcelPractice\MyFirstApp\node_modules\@fugood\react-native-audio-pcm-stream\android\src\main\AndroidManifest.xml:4:5-70
++7-->C:\projects\NextJsAxcelPractice\MyFirstApp\node_modules\@fugood\react-native-audio-pcm-stream\android\src\main\AndroidManifest.xml:4:22-68
++8
++9</manifest>
+diff --git a/node_modules/@fugood/react-native-audio-pcm-stream/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml b/node_modules/@fugood/react-native-audio-pcm-stream/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml
+new file mode 100644
+index 0000000..5ab8304
+--- /dev/null
++++ b/node_modules/@fugood/react-native-audio-pcm-stream/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml
+@@ -0,0 +1,9 @@
++<?xml version="1.0" encoding="utf-8"?>
++<manifest xmlns:android="http://schemas.android.com/apk/res/android"
++    package="com.imxiqi.rnliveaudiostream" >
++
++    <uses-sdk android:minSdkVersion="24" />
++
++    <uses-permission android:name="android.permission.RECORD_AUDIO" />
++
++</manifest>
+\ No newline at end of file
+diff --git a/node_modules/@fugood/react-native-audio-pcm-stream/android/build/intermediates/navigation_json/debug/extractDeepLinksDebug/navigation.json b/node_modules/@fugood/react-native-audio-pcm-stream/android/build/intermediates/navigation_json/debug/extractDeepLinksDebug/navigation.json
+new file mode 100644
+index 0000000..0637a08
+--- /dev/null
++++ b/node_modules/@fugood/react-native-audio-pcm-stream/android/build/intermediates/navigation_json/debug/extractDeepLinksDebug/navigation.json
+@@ -0,0 +1 @@
++[]
+\ No newline at end of file
+diff --git a/node_modules/@fugood/react-native-audio-pcm-stream/android/build/intermediates/nested_resources_validation_report/debug/generateDebugResources/nestedResourcesValidationReport.txt b/node_modules/@fugood/react-native-audio-pcm-stream/android/build/intermediates/nested_resources_validation_report/debug/generateDebugResources/nestedResourcesValidationReport.txt
+new file mode 100644
+index 0000000..08f4ebe
+--- /dev/null
++++ b/node_modules/@fugood/react-native-audio-pcm-stream/android/build/intermediates/nested_resources_validation_report/debug/generateDebugResources/nestedResourcesValidationReport.txt
+@@ -0,0 +1 @@
++0 Warning/Error
+\ No newline at end of file
+diff --git a/node_modules/@fugood/react-native-audio-pcm-stream/android/build/intermediates/runtime_library_classes_dir/debug/bundleLibRuntimeToDirDebug/com/imxiqi/rnliveaudiostream/RNLiveAudioStreamModule$1.class b/node_modules/@fugood/react-native-audio-pcm-stream/android/build/intermediates/runtime_library_classes_dir/debug/bundleLibRuntimeToDirDebug/com/imxiqi/rnliveaudiostream/RNLiveAudioStreamModule$1.class
+new file mode 100644
+index 0000000..8b640d6
+Binary files /dev/null and b/node_modules/@fugood/react-native-audio-pcm-stream/android/build/intermediates/runtime_library_classes_dir/debug/bundleLibRuntimeToDirDebug/com/imxiqi/rnliveaudiostream/RNLiveAudioStreamModule$1.class differ
+diff --git a/node_modules/@fugood/react-native-audio-pcm-stream/android/build/intermediates/runtime_library_classes_dir/debug/bundleLibRuntimeToDirDebug/com/imxiqi/rnliveaudiostream/RNLiveAudioStreamModule.class b/node_modules/@fugood/react-native-audio-pcm-stream/android/build/intermediates/runtime_library_classes_dir/debug/bundleLibRuntimeToDirDebug/com/imxiqi/rnliveaudiostream/RNLiveAudioStreamModule.class
+new file mode 100644
+index 0000000..632db7b
+Binary files /dev/null and b/node_modules/@fugood/react-native-audio-pcm-stream/android/build/intermediates/runtime_library_classes_dir/debug/bundleLibRuntimeToDirDebug/com/imxiqi/rnliveaudiostream/RNLiveAudioStreamModule.class differ
+diff --git a/node_modules/@fugood/react-native-audio-pcm-stream/android/build/intermediates/runtime_library_classes_dir/debug/bundleLibRuntimeToDirDebug/com/imxiqi/rnliveaudiostream/RNLiveAudioStreamPackage.class b/node_modules/@fugood/react-native-audio-pcm-stream/android/build/intermediates/runtime_library_classes_dir/debug/bundleLibRuntimeToDirDebug/com/imxiqi/rnliveaudiostream/RNLiveAudioStreamPackage.class
+new file mode 100644
+index 0000000..7a96287
+Binary files /dev/null and b/node_modules/@fugood/react-native-audio-pcm-stream/android/build/intermediates/runtime_library_classes_dir/debug/bundleLibRuntimeToDirDebug/com/imxiqi/rnliveaudiostream/RNLiveAudioStreamPackage.class differ
+diff --git a/node_modules/@fugood/react-native-audio-pcm-stream/android/build/intermediates/symbol_list_with_package_name/debug/generateDebugRFile/package-aware-r.txt b/node_modules/@fugood/react-native-audio-pcm-stream/android/build/intermediates/symbol_list_with_package_name/debug/generateDebugRFile/package-aware-r.txt
+new file mode 100644
+index 0000000..6962f85
+--- /dev/null
++++ b/node_modules/@fugood/react-native-audio-pcm-stream/android/build/intermediates/symbol_list_with_package_name/debug/generateDebugRFile/package-aware-r.txt
+@@ -0,0 +1 @@
++com.imxiqi.rnliveaudiostream
+diff --git a/node_modules/@fugood/react-native-audio-pcm-stream/android/build/outputs/logs/manifest-merger-debug-report.txt b/node_modules/@fugood/react-native-audio-pcm-stream/android/build/outputs/logs/manifest-merger-debug-report.txt
+new file mode 100644
+index 0000000..4de4a01
+--- /dev/null
++++ b/node_modules/@fugood/react-native-audio-pcm-stream/android/build/outputs/logs/manifest-merger-debug-report.txt
+@@ -0,0 +1,21 @@
++-- Merging decision tree log ---
++manifest
++ADDED from C:\projects\NextJsAxcelPractice\MyFirstApp\node_modules\@fugood\react-native-audio-pcm-stream\android\src\main\AndroidManifest.xml:2:1-5:12
++INJECTED from C:\projects\NextJsAxcelPractice\MyFirstApp\node_modules\@fugood\react-native-audio-pcm-stream\android\src\main\AndroidManifest.xml:2:1-5:12
++	package
++		ADDED from C:\projects\NextJsAxcelPractice\MyFirstApp\node_modules\@fugood\react-native-audio-pcm-stream\android\src\main\AndroidManifest.xml:3:11-49
++		INJECTED from C:\projects\NextJsAxcelPractice\MyFirstApp\node_modules\@fugood\react-native-audio-pcm-stream\android\src\main\AndroidManifest.xml
++	xmlns:android
++		ADDED from C:\projects\NextJsAxcelPractice\MyFirstApp\node_modules\@fugood\react-native-audio-pcm-stream\android\src\main\AndroidManifest.xml:2:11-69
++uses-permission#android.permission.RECORD_AUDIO
++ADDED from C:\projects\NextJsAxcelPractice\MyFirstApp\node_modules\@fugood\react-native-audio-pcm-stream\android\src\main\AndroidManifest.xml:4:5-70
++	android:name
++		ADDED from C:\projects\NextJsAxcelPractice\MyFirstApp\node_modules\@fugood\react-native-audio-pcm-stream\android\src\main\AndroidManifest.xml:4:22-68
++uses-sdk
++INJECTED from C:\projects\NextJsAxcelPractice\MyFirstApp\node_modules\@fugood\react-native-audio-pcm-stream\android\src\main\AndroidManifest.xml reason: use-sdk injection requested
++INJECTED from C:\projects\NextJsAxcelPractice\MyFirstApp\node_modules\@fugood\react-native-audio-pcm-stream\android\src\main\AndroidManifest.xml
++INJECTED from C:\projects\NextJsAxcelPractice\MyFirstApp\node_modules\@fugood\react-native-audio-pcm-stream\android\src\main\AndroidManifest.xml
++	android:targetSdkVersion
++		INJECTED from C:\projects\NextJsAxcelPractice\MyFirstApp\node_modules\@fugood\react-native-audio-pcm-stream\android\src\main\AndroidManifest.xml
++	android:minSdkVersion
++		INJECTED from C:\projects\NextJsAxcelPractice\MyFirstApp\node_modules\@fugood\react-native-audio-pcm-stream\android\src\main\AndroidManifest.xml
+diff --git a/node_modules/@fugood/react-native-audio-pcm-stream/android/build/tmp/compileDebugJavaWithJavac/compileTransaction/stash-dir/RNLiveAudioStreamModule$1.class.uniqueId1 b/node_modules/@fugood/react-native-audio-pcm-stream/android/build/tmp/compileDebugJavaWithJavac/compileTransaction/stash-dir/RNLiveAudioStreamModule$1.class.uniqueId1
+new file mode 100644
+index 0000000..8b640d6
+Binary files /dev/null and b/node_modules/@fugood/react-native-audio-pcm-stream/android/build/tmp/compileDebugJavaWithJavac/compileTransaction/stash-dir/RNLiveAudioStreamModule$1.class.uniqueId1 differ
+diff --git a/node_modules/@fugood/react-native-audio-pcm-stream/android/build/tmp/compileDebugJavaWithJavac/compileTransaction/stash-dir/RNLiveAudioStreamModule.class.uniqueId2 b/node_modules/@fugood/react-native-audio-pcm-stream/android/build/tmp/compileDebugJavaWithJavac/compileTransaction/stash-dir/RNLiveAudioStreamModule.class.uniqueId2
+new file mode 100644
+index 0000000..632db7b
+Binary files /dev/null and b/node_modules/@fugood/react-native-audio-pcm-stream/android/build/tmp/compileDebugJavaWithJavac/compileTransaction/stash-dir/RNLiveAudioStreamModule.class.uniqueId2 differ
+diff --git a/node_modules/@fugood/react-native-audio-pcm-stream/android/build/tmp/compileDebugJavaWithJavac/compileTransaction/stash-dir/RNLiveAudioStreamPackage.class.uniqueId0 b/node_modules/@fugood/react-native-audio-pcm-stream/android/build/tmp/compileDebugJavaWithJavac/compileTransaction/stash-dir/RNLiveAudioStreamPackage.class.uniqueId0
+new file mode 100644
+index 0000000..7a96287
+Binary files /dev/null and b/node_modules/@fugood/react-native-audio-pcm-stream/android/build/tmp/compileDebugJavaWithJavac/compileTransaction/stash-dir/RNLiveAudioStreamPackage.class.uniqueId0 differ
+diff --git a/node_modules/@fugood/react-native-audio-pcm-stream/android/build/tmp/compileDebugJavaWithJavac/previous-compilation-data.bin b/node_modules/@fugood/react-native-audio-pcm-stream/android/build/tmp/compileDebugJavaWithJavac/previous-compilation-data.bin
+new file mode 100644
+index 0000000..5b4d16c
+Binary files /dev/null and b/node_modules/@fugood/react-native-audio-pcm-stream/android/build/tmp/compileDebugJavaWithJavac/previous-compilation-data.bin differ
+diff --git a/node_modules/@fugood/react-native-audio-pcm-stream/android/src/main/java/com/imxiqi/rnliveaudiostream/RNLiveAudioStreamModule.java b/node_modules/@fugood/react-native-audio-pcm-stream/android/src/main/java/com/imxiqi/rnliveaudiostream/RNLiveAudioStreamModule.java
+index 6d7d17d..20ea92d 100644
+--- a/node_modules/@fugood/react-native-audio-pcm-stream/android/src/main/java/com/imxiqi/rnliveaudiostream/RNLiveAudioStreamModule.java
++++ b/node_modules/@fugood/react-native-audio-pcm-stream/android/src/main/java/com/imxiqi/rnliveaudiostream/RNLiveAudioStreamModule.java
+@@ -39,6 +39,16 @@ public class RNLiveAudioStreamModule extends ReactContextBaseJavaModule {
+         return "RNLiveAudioStream";
+     }
+ 
++    @ReactMethod
++    public void addListener(String eventName) {
++        // Required by NativeEventEmitter on React Native 0.65 and newer.
++    }
++
++    @ReactMethod
++    public void removeListeners(Integer count) {
++        // Required by NativeEventEmitter on React Native 0.65 and newer.
++    }
++
+     @ReactMethod
+     public void init(ReadableMap options, Promise promise) {
+         sampleRateInHz = 44100;
